@@ -1,0 +1,17 @@
+{
+  "name": "Rawcord \u2014 Independent Development",
+  "short_name": "Rawcord",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#080808",
+  "theme_color": "#080808",
+  "icons": [
+    {
+      "src": "./rawcord-icon.png",
+      "sizes": "1536x1536",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
